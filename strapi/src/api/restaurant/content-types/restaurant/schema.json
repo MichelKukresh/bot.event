@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "restaurants",
+  "info": {
+    "singularName": "restaurant",
+    "pluralName": "restaurants",
+    "displayName": "Рестораны"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "text",
+      "required": true,
+      "unique": true
+    },
+    "idOpera": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "isVorking": {
+      "type": "boolean"
+    },
+    "address": {
+      "type": "text",
+      "default": "Адрес",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "default": "Описание",
+      "required": true
+    },
+    "itemImage": {
+      "type": "component",
+      "component": "shared.item-image",
+      "repeatable": true,
+      "min": 1,
+      "max": 10
+    }
+  }
+}
